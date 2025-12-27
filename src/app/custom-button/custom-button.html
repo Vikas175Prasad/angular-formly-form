@@ -1,0 +1,5 @@
+<div>
+      <button [type]="props.type" [ngClass]="'btn btn-' + props['btnType']" (click)="onClick($event)">
+        {{ props['text'] }}
+      </button>
+    </div>

@@ -1,0 +1,7 @@
+<input
+  type="file"
+  class="form-control"
+  [attr.accept]="props['accept']"
+  [attr.multiple]="props['multiple'] ? '' : null"
+  (change)="onFileChange($event)"
+/>
